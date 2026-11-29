@@ -3,7 +3,7 @@
 // Language: Python3​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/PUZHUNT
-// Solved on: 2026-11-28T08:56:10.460Z
+// Solved on: 2026-11-29T16:17:49.697Z
 
 # cook your dish here
 
