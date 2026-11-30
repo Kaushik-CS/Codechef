@@ -1,0 +1,8 @@
+// Problem: TALLER
+// Platform: codechef
+// Language: ​​
+// Verdict: Accepted
+// URL: https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/TALLER
+// Solved on: 2026-11-30T16:05:12.036Z
+
+# cook your dish here
